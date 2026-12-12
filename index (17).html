@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>El Hogar de Lily · San Martín de los Andes</title>
+<meta name="claude:search" content="Página web de una sola hoja para un alojamiento en San Martín de los Andes: portada, consulta de fechas por WhatsApp, fotos, tarifas por noche, reseña de huésped, alrededores y preguntas frecuentes. Estilo cálido en violeta y madera, pensada para el celular. Plantilla de web para cabañas y alojamientos.">
+<meta name="theme-color" content="#BDB1DE">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Hogar de Lily">
+<meta property="og:type" content="website">
+<meta property="og:title" content="El Hogar de Lily · San Martín de los Andes">
+<meta property="og:description" content="Un espacio en mi hogar para mujeres que viajan solas, a tres calles del lago. Promo exclusiva de esta página.">
+<meta property="og:image" content="https://elhogardelily-dev.github.io/elhogardelily/preview.jpg">
+<meta property="og:url" content="https://elhogardelily-dev.github.io/elhogardelily/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Alojamiento en pleno centro de San Martín de los Andes, a tres calles del lago. Consultá disponibilidad por WhatsApp.">
+<style>
+:root{
+  --deep:#2F2262; --mid:#5B49A8; --lilac:#BDB1DE; --soft:#EFEBF8; --cream:#FBF9F5;
+  --wood:#8A5A3B; --ink:#271E4A; --muted:#6B6488; --line:#E3DEF0;
+  --serif:Georgia,'Times New Roman',serif; --sans:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:28px;color:var(--deep);margin-bottom:8px}
+.eyebrow{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);font-weight:700;margin-bottom:10px}
+section{padding:46px 0}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;min-height:590px;background:#2F4F7A;color:#fff;text-align:center}
+.hero .bgblur{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(18px) saturate(1.15)}
+.hero .bgfull{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,760px);display:block;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34%);mask-image:linear-gradient(180deg,transparent 0,#000 34%)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,34,98,.62) 0%,rgba(47,34,98,.34) 48%,rgba(47,34,98,0) 78%)}
+.hero .content{position:relative;padding:26px 22px 0;max-width:560px;margin:0 auto}
+.hero .logo{width:170px;margin:0 auto;filter:drop-shadow(0 2px 10px rgba(0,0,0,.35))}
+.hero h1{margin-top:20px;font-size:32px;text-shadow:0 2px 16px rgba(0,0,0,.45)}
+.hero p{margin-top:12px;font-size:17px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.ctastrip{background:var(--lilac);padding:20px;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:14px 26px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;font-family:var(--sans)}
+.btn-wa{background:var(--deep);color:#fff}
+.btn-main{background:var(--deep);color:#fff}
+.btn-ig{background:#fff;color:var(--deep);border:2px solid var(--deep)}
+
+/* PROPUESTA */
+.prop h2{margin-bottom:14px}
+.voice{display:flex;align-items:center;gap:14px;width:100%;background:var(--lilac);color:var(--deep);border:0;border-radius:18px;padding:14px 18px;cursor:pointer;font-family:var(--sans);text-align:left}
+.voice .pl{flex:0 0 46px;height:46px;border-radius:50%;background:var(--deep);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+.voice b{display:block;font-size:16.5px}
+.voice small{color:#3A2F66;font-size:13px}
+.bar{height:5px;border-radius:3px;background:var(--line);margin:10px 4px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--mid)}
+.proptext{margin-top:18px}
+.proptext p{margin-top:12px;font-size:17px;line-height:1.6}
+.proptext p:first-child{font-family:var(--serif);font-size:21px;line-height:1.4;color:var(--deep);margin-top:0}
+
+/* FORM */
+.formcard{background:#fff;border-radius:22px;box-shadow:0 14px 40px rgba(47,34,98,.14);padding:22px 20px;margin:0 auto;position:relative;max-width:520px;border:1px solid var(--line)}
+.formcard h3{font-size:21px;color:var(--deep);margin-bottom:12px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.row2>div{min-width:0}
+label{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:5px}
+input,select{width:100%;min-width:0;max-width:100%;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;color:var(--ink);background:#fff;font-family:var(--sans)}
+input:focus,select:focus{outline:2px solid var(--lilac);border-color:var(--mid)}
+.formcard .btn{width:100%;margin-top:16px}
+.est{margin-top:12px;padding:11px 13px;border-radius:12px;background:var(--soft);font-size:14.5px;color:var(--ink);display:none}
+.est.warn{background:#FFF1E6;color:#7A3E10}
+.est b{color:var(--deep)}
+
+/* RATINGS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:34px;text-align:center}
+.stat{background:var(--soft);border-radius:16px;padding:16px 6px}
+.stat b{display:block;font-family:var(--serif);font-size:26px;color:var(--deep)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.countries{margin-top:14px;text-align:center;font-size:14px;color:var(--muted)}
+
+/* INTRO */
+.intro p{margin-top:12px;font-size:16.5px}
+
+/* GALLERY */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.gal figure{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--soft);aspect-ratio:1/1}
+.gal figure.wide{grid-column:span 2;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;color:#fff;font-size:13.5px;background:linear-gradient(transparent,rgba(30,20,70,.78))}
+.note{margin-top:14px;font-size:14.5px;color:var(--muted);background:var(--soft);border-radius:14px;padding:12px 14px}
+
+/* TARIFAS */
+.rates{background:var(--lilac);color:var(--ink)}
+.rates h2{color:var(--deep)}
+.rates .eyebrow{color:#4B3A8C}
+.rate{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid rgba(47,34,98,.22)}
+.rate small{display:block;color:#4B3A8C;font-size:13px}
+.rate .pp{text-align:right}
+.rate .old{display:block;font-size:15px;color:#6B6488;text-decoration:line-through}
+.rate .p{font-family:var(--serif);font-size:26px;white-space:nowrap;color:var(--deep)}
+.promo{display:inline-block;background:var(--deep);color:#fff;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;margin-bottom:6px}
+.promonote{margin-top:12px;font-size:14.5px;color:var(--deep)}
+.rates ul{list-style:none;margin-top:18px}
+.rates li{padding:7px 0 7px 26px;position:relative;font-size:15.5px}
+.rates li::before{content:"✦";position:absolute;left:0;color:var(--deep)}
+.rates .fine{margin-top:12px;font-size:13.5px;color:#4B3A8C}
+
+/* REVIEW */
+.review{background:var(--soft);border-radius:22px;padding:26px 22px;position:relative}
+.review q{font-family:var(--serif);font-size:20.5px;line-height:1.4;color:var(--deep);display:block;quotes:"“" "”"}
+.review .who{margin-top:14px;font-size:14px;color:var(--muted)}
+.review .who b{color:var(--ink)}
+.score{display:inline-block;background:var(--deep);color:#fff;border-radius:10px;padding:2px 10px;font-weight:700;margin-left:6px}
+
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.badge{background:var(--lilac);border-radius:16px;padding:14px 12px;text-align:center;color:var(--deep)}
+.badge b{display:block;font-family:var(--serif);font-size:28px}
+.badge span{font-size:13px;color:#3A2F66}
+.rcard{flex:0 0 84%;max-width:310px;scroll-snap-align:start;background:var(--soft);border-radius:20px;padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.rcard q{font-family:var(--serif);font-size:18px;line-height:1.42;color:var(--deep);quotes:"“" "”"}
+.rcard .who{font-size:14px;color:var(--muted)}
+.rcard .who b{color:var(--ink)}
+/* ALREDEDOR */
+.scroller{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 14px;margin:16px -20px 0;scroll-padding-left:20px;-webkit-overflow-scrolling:touch}
+.scroller::-webkit-scrollbar{display:none}
+.card{flex:0 0 68%;max-width:260px;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.card img{width:100%;height:240px;object-fit:cover}
+.card p{padding:12px 14px;font-size:14.5px}
+
+/* MAPA */
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);margin-top:16px;background:var(--soft)}
+.map .pin{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:30px 16px 22px;background:linear-gradient(180deg,#EFEBF8,#DCD3F0)}
+.pinlogo{width:78px;height:78px;border-radius:50%;background:var(--lilac);border:3px solid #fff;box-shadow:0 6px 18px rgba(47,34,98,.25);display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.pinlogo img{width:52px}
+.map .pin b{font-family:var(--serif);font-size:22px;color:var(--deep)}
+.map .pin span{font-size:14.5px;color:var(--muted)}
+.map .cap{padding:12px 14px;font-size:14px;color:var(--muted)}
+.maplink{display:inline-block;margin-top:10px;color:var(--mid);font-weight:700}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:12px;color:var(--deep)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--mid);line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--ink);font-size:15.5px}
+
+/* FOOTER */
+footer{background:var(--lilac);color:var(--deep);text-align:center;padding:40px 20px 110px}
+footer .logovid{display:block;width:210px;height:210px;margin:0 auto 6px;mix-blend-mode:lighten;pointer-events:none}
+footer .credit a{color:inherit;text-decoration:none;display:inline-flex;flex-direction:column;align-items:center;gap:8px}
+footer .credit img{width:150px;border-radius:14px;box-shadow:0 4px 14px rgba(47,34,98,.25)}
+footer p{font-size:14px;color:#3A2F66;margin-top:8px}
+footer .credit{margin-top:22px;font-size:12px;opacity:.75}
+
+/* FLOAT WA */
+.fab{position:fixed;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:48px;height:48px;border-radius:50%;background:var(--deep);border:3px solid var(--lilac);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.fab svg{width:27px;height:27px;fill:#fff}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;background:rgba(20,12,50,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:100%;border-radius:12px}
+.lb button{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
+
+.langs{position:absolute;top:12px;right:12px;z-index:6;display:flex;gap:2px;background:rgba(255,255,255,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:22px;padding:3px}
+.langs button{border:0;background:transparent;color:#fff;font:700 13px var(--sans);padding:6px 11px;border-radius:18px;cursor:pointer;letter-spacing:.04em}
+.langs button.on{background:#fff;color:var(--deep)}
+.langnote{margin-top:16px;font-size:15px;color:var(--deep);background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.rcard .tr{align-self:flex-start;background:none;border:0;padding:0;font:12.5px var(--sans);color:var(--mid);text-decoration:underline;cursor:pointer;text-align:left}
+.rcard{align-self:flex-start;justify-content:flex-start}
+.host{display:flex;align-items:center;gap:14px;margin:4px 0 16px}
+.host img{width:74px;height:74px;border-radius:50%;object-fit:cover;object-position:50% 40%;border:3px solid var(--lilac);flex:0 0 74px}
+.host b{display:block;font-family:var(--serif);font-size:19px;color:var(--deep)}
+.host span{font-size:14px;color:var(--muted)}
+.amen{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.amen div{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:12px 12px;font-size:14.5px;line-height:1.3}
+.amen i{font-style:normal;font-size:22px;flex:0 0 auto}
+.steps{list-style:none;margin-top:6px;counter-reset:st}
+.steps li{counter-increment:st;position:relative;padding:8px 0 8px 44px;font-size:15.5px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:6px;width:30px;height:30px;border-radius:50%;background:var(--deep);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+.stepsT{margin-top:26px;font-family:var(--serif);font-size:21px;color:var(--deep)}
+.swipe{margin-top:2px;font-size:13px;color:var(--muted);text-align:right;padding-right:4px}
+.fab{opacity:0;pointer-events:none;transition:opacity .25s}
+.fab.on{opacity:1;pointer-events:auto}
+.gal figure.wide img{object-position:50% 62%}
+.wahint{display:none;margin-top:10px;font-size:13px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <div class="langs" role="group" aria-label="Idioma / Language / Idioma"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="pt">PT</button></div>
+  <div class="bgblur" id="bgBlur"></div>
+  <img class="bgfull" id="heroPhoto" alt="San Martín de los Andes">
+  <div class="shade"></div>
+  <div class="content">
+    <img class="logo" id="logoTop" alt="El Hogar de Lily">
+    <h1 id="h1"></h1>
+    <p id="sub"></p>
+  </div>
+</header>
+<div class="ctastrip"><a class="btn btn-wa" id="ctaTop" data-t="ctaWA" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>
+
+<div class="wrap" style="padding-top:22px"><div class="stats" id="stats" style="margin-top:0"></div></div>
+
+<section class="prop" style="padding-top:34px;padding-bottom:10px"><div class="wrap">
+  <div class="eyebrow" data-t="eyPropuesta">Mi propuesta</div>
+  <h2 id="propTitle"></h2>
+  <div class="host"><img id="hostImg" alt="Lily"><div><b data-t="hostB">Soy Lily</b><span data-t="hostS">Tu anfitriona</span></div></div>
+  <audio id="voice" preload="metadata"></audio>
+  <button class="voice" id="voiceBtn" type="button"><span class="pl" id="voiceIcon">▶</span><span><b data-t="voiceB">Escuchá mi voz</b><small id="voiceTime"></small></span></button>
+  <div class="bar"><i id="voiceBar"></i></div>
+  <div class="proptext" id="propText"></div>
+  <div class="langnote" id="langNote"></div>
+</div></section>
+
+<div class="wrap" style="padding-top:18px">
+  <form class="formcard" id="form" onsubmit="return false">
+    <h3 data-t="formT">Planificá tu estadía</h3>
+    <div class="row2">
+      <div><label for="d1" data-t="lblIn">Ingreso</label><input type="date" id="d1"></div>
+      <div><label for="d2" data-t="lblOut">Egreso</label><input type="date" id="d2"></div>
+    </div>
+    
+    <div class="est" id="est"></div>
+    <button class="btn btn-main" id="send" type="button" data-t="send">Consultar disponibilidad</button>
+    <p class="wahint" id="waHint"></p>
+  </form>
+
+  <p class="countries" id="countries"></p>
+</div>
+
+<section class="intro"><div class="wrap">
+  <div class="eyebrow" data-t="eyUbic">La ubicación</div>
+  <h2 id="introTitle"></h2>
+  <div id="introText"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-t="eyLugar">El lugar</div>
+  <h2 data-t="h2Lugar">Mirá cómo se vive</h2>
+  <div class="gal" id="gal"></div>
+  <div class="note" id="shareNote"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-t="eyInc">Qué incluye</div>
+  <h2 data-t="h2Inc">Todo lo que necesitás</h2>
+  <div class="amen" id="amen"></div>
+  <p class="note" id="amenNo"></p>
+</div></section>
+
+<section class="rates"><div class="wrap">
+  <div class="eyebrow" data-t="eyTar">Tarifas</div>
+  <h2 data-t="h2Tar">Precios por noche</h2>
+  <div id="promoBox"></div>
+  <div id="rates"></div>
+  <p class="promonote" id="promoNote"></p>
+  <ul id="rules"></ul>
+  <h3 class="stepsT" id="stepsT"></h3>
+  <ol class="steps" id="steps"></ol>
+  <p class="fine" id="fine"></p>
+  <a class="btn btn-wa" style="margin-top:22px" id="ctaRates" data-t="ctaWA" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow" data-t="eyPal">En sus palabras</div>
+  <h2 data-t="h2Pal">Lo que cuentan quienes se hospedaron</h2>
+  <div class="badges" id="badges"></div>
+</div>
+<div class="wrap"><div class="scroller" id="revs"></div><p class="swipe" data-t="swipe">Deslizá →</p></div>
+</section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-t="eyAlr">Alrededores</div>
+  <h2 data-t="h2Alr">Un paseo a pasos de casa</h2>
+</div>
+<div class="wrap"><div class="scroller" id="near"></div><p class="swipe" data-t="swipe">Deslizá →</p></div>
+</section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-t="eyMap">Ubicación</div>
+  <h2 data-t="h2Map">En pleno centro</h2>
+  <div class="map">
+    <div class="pin"><div class="pinlogo"><img id="pinImg" alt=""></div><b data-t="pinT">Zona céntrica</b><span data-t="pinS">San Martín de los Andes · a tres calles del lago</span></div>
+    <div class="cap" id="mapcap"></div>
+  </div>
+  <a class="maplink" id="maplink" data-t="maplink" href="#" target="_blank" rel="noopener">Abrir la zona en Google Maps →</a>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="review" style="background:var(--lilac);color:var(--ink);text-align:center">
+    <h2 style="color:var(--deep);font-size:25px" id="tripT"></h2>
+    <p style="margin:12px 0 18px;font-size:16px" id="tripP"></p>
+    <a class="btn btn-wa" id="ctaTrip" data-t="ctaWA2" href="#" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="eyebrow" data-t="eyFaq">Preguntas frecuentes</div>
+  <h2 data-t="h2Faq">Antes de reservar</h2>
+  <div id="faq" style="margin-top:10px"></div>
+</div></section>
+
+<footer>
+  <video class="logovid" id="logoVid" muted loop autoplay playsinline preload="auto" aria-label="El Hogar de Lily"></video>
+  <p id="footTxt"></p>
+  <div style="display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:18px">
+  <a class="btn btn-wa" id="ctaFoot" data-t="ctaWA2" href="#" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+  <a class="btn btn-ig" id="ctaIg" data-t="ig" href="#" target="_blank" rel="noopener">Instagram @elhogardelily</a></div>
+  <p class="credit"><a href="https://www.instagram.com/vexxa.solucionesdigitales" target="_blank" rel="noopener"><span data-t="credit">Creado por</span><img id="vexxaImg" alt="VEXXA · Soluciones Digitales Boutique"><span>@vexxa.solucionesdigitales</span></a></p>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.18 1.6 6L4 29l8.1-1.56a12 12 0 0 0 3.94.66C22.68 28.1 28.08 22.7 28.08 16.06 28.08 9.4 22.68 3 16.04 3zm0 22.1c-1.2 0-2.38-.3-3.42-.9l-.5-.3-4.8.92.94-4.66-.32-.52a9.9 9.9 0 0 1-1.5-5.2c0-5.5 4.5-10 10-10s10 4.5 10 10-4.46 10.66-9.4 10.66zm5.5-7.5c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.96 1.2-.18.2-.35.22-.65.08-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.5-1.8-1.7-2.1-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.68-1.64-.93-2.25-.25-.6-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5 0 1.48 1.08 2.9 1.23 3.1.15.2 2.12 3.24 5.13 4.54.72.3 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.08 1.8-.74 2.05-1.45.25-.7.25-1.32.18-1.45-.08-.12-.28-.2-.58-.35z"/></svg>
+</a>
+
+<div class="lb" id="lb"><button id="lbx" aria-label="Cerrar">×</button><img id="lbi" alt=""></div>
+
+<script>
+/* =====================================================
+   DATOS DE ESTE ALOJAMIENTO — es lo único que cambia
+   en cada cliente. Textos en 3 idiomas (es / en / pt).
+   ===================================================== */
+const SITE={
+  whatsapp:"5491130820725",
+  instagram:"elhogardelily",
+  saludoWA:"Hola Lily, quisiera consultar disponibilidad en El Hogar de Lily.", /* siempre en español: es el idioma de la casa */
+  promoAntes:"2026-12-27",
+  minNoches:3,
+  tarifas:[
+    {real:62000,promo:52000,meses:[11]},
+    {real:69000,promo:59000,meses:[0,1]}
+  ],
+  galeria:[{k:"cama1",wide:true},{k:"cama4"},{k:"cama3"},{k:"cama2"},{k:"cama5",pos:"50% 100%"},{k:"comedor"},{k:"bano"},{k:"cocina",wide:true}],
+  alrededores:["playa","cerveza","mirador","puerto","plaza","costanera"],
+  mapaEnlace:"https://www.google.com/maps/search/?api=1&query=Rivadavia+850%2C+San+Mart%C3%ADn+de+los+Andes%2C+Neuqu%C3%A9n",
+  /* o = idioma original. orig = texto original si no es es/en/pt. */
+  resenas:[
+    {a:"Naila",src:"Booking.com",nota:"10/10",o:"es",t:{
+      es:"Vas a llegar a un hogar, fui sola y me cuidaron como a una hija. Realmente increíble.",
+      en:"You'll arrive at a home. I went alone and they looked after me like a daughter. Truly incredible.",
+      pt:"Você vai chegar a um lar. Fui sozinha e cuidaram de mim como de uma filha. Realmente incrível."}},
+    {a:"Mariela",src:"Airbnb",nota:"5/5",o:"es",t:{
+      es:"El hogar de Lily es muy cálido, cómodo y limpio. Tiene una ubicación céntrica excelente para moverte y, sin embargo, es muy tranquilo para descansar por las noches. Lily es una gran anfitriona, te brinda tanto privacidad como compañía grata… Me llevo momentos hermosos de los días que pasé con Lily. ¡Gracias!",
+      en:"Lily's home is very warm, comfortable and clean. Its central location is excellent for getting around and yet it's very quiet for resting at night. Lily is a great host, she offers both privacy and pleasant company… I take away beautiful moments from the days I spent with Lily. Thank you!",
+      pt:"A casa da Lily é muito calorosa, confortável e limpa. Tem uma localização central excelente para se locomover e, mesmo assim, é muito tranquila para descansar à noite. A Lily é uma grande anfitriã, oferece tanto privacidade quanto uma companhia agradável… Levo momentos lindos dos dias que passei com a Lily. Obrigada!"}},
+    {a:"Catalina",src:"Colombia · Booking.com",nota:"10/10",o:"es",t:{
+      es:"Lily es excepcional, es una mujer muy cálida y amable, se preocupa de que los huéspedes estén cómodos, que no nos falte nada, me sentí muy acogida y tranquila… tiene una gata hermosa! recomiendo este hospedaje 10/10",
+      en:"Lily is exceptional, a very warm and kind woman. She makes sure guests are comfortable and lack nothing; I felt very welcomed and calm… she has a beautiful cat! I recommend this place, 10/10",
+      pt:"A Lily é excepcional, uma mulher muito calorosa e gentil, se preocupa que os hóspedes estejam confortáveis e que não falte nada; me senti muito acolhida e tranquila… ela tem uma gata linda! Recomendo esta hospedagem, 10/10"}},
+    {a:"Anna",src:"Airbnb",nota:"5/5",o:"en",t:{
+      es:"Pasé dos semanas increíbles en este lugar. Lily es una mujer maravillosa y amable, ayuda con cualquier duda y siempre fue muy buena conmigo. Su lugar es acogedor, cálido y está en la ubicación perfecta, muy cerca de la parada de colectivos y de un gran supermercado. Siempre me sentí cómoda y sin dudas lo recomendaré a todos, sobre todo si viajás sola. Espero volver.",
+      en:"I spent an amazing two weeks in this place. Lily is a wonderful and kind woman, she helps with any questions and always was so nice to me. Her place is cozy, warm and in the perfect location, very close to the bus stop and a big supermarket. I always feel comfortable and for sure will suggest this place to everybody, especially if you travel alone. Hope to come back.",
+      pt:"Passei duas semanas incríveis neste lugar. A Lily é uma mulher maravilhosa e gentil, ajuda com qualquer dúvida e sempre foi muito querida comigo. O lugar dela é aconchegante, caloroso e fica na localização perfeita, bem perto do ponto de ônibus e de um grande supermercado. Sempre me senti confortável e com certeza vou recomendar a todos, principalmente se você viaja sozinha. Espero voltar."}},
+    {a:"Marianne",src:"Instagram",o:"fr",orig:"Lily nous a magnifiquement accueillies! Nous nous sommes senties tout de suite comme à la maison! Son appartement est chaleureux et super bien situé! Lily est toujours disponible pour nous aider ou partager un moment avec nous, c'est une personne très attachante, nous reviendrons chez elle.",t:{
+      es:"¡Lily nos recibió de maravilla! ¡Nos sentimos enseguida como en casa! Su departamento es cálido y está súper bien ubicado. Lily siempre está disponible para ayudarnos o compartir un momento con nosotras, es una persona muy entrañable, volveremos a su casa.",
+      en:"Lily welcomed us wonderfully! We felt at home right away! Her apartment is warm and superbly located. Lily is always available to help us or share a moment with us, she is a very endearing person, and we will come back to her place.",
+      pt:"A Lily nos recebeu maravilhosamente! Nos sentimos logo em casa! O apartamento dela é caloroso e super bem localizado. A Lily está sempre disponível para nos ajudar ou compartilhar um momento conosco, é uma pessoa muito cativante, voltaremos à casa dela."}},
+    {a:"Anna Katrine",src:"Instagram",o:"da",orig:"Sikken en gæstfrihed jeg mødte hos Lily. Selvom forholdene i forhold til overnatning er små, så har det været en fornøjelse at bo her. Hvis man kan lide katte, er det endnu bedre. Tak for denne gang. Jeg håber andre vil besøge dit fine hjem.",t:{
+      es:"Qué hospitalidad la que encontré en lo de Lily. Aunque el alojamiento es pequeño, fue un placer alojarme aquí. Si te gustan los gatos, es todavía mejor. Gracias por esta vez. Espero que otras personas visiten tu hermoso hogar.",
+      en:"What hospitality I met at Lily's. Even though the accommodation is small, it has been a pleasure to stay here. If you like cats, it's even better. Thank you for this time. I hope others will visit your lovely home.",
+      pt:"Que hospitalidade encontrei na casa da Lily. Embora a acomodação seja pequena, foi um prazer ficar aqui. Se você gosta de gatos, é ainda melhor. Obrigada por esta vez. Espero que outras pessoas visitem o seu lindo lar."}},
+    {a:"Daila",src:"Instagram",o:"it",orig:"Lili una persona super ospitale! Nella suo appartamento è come sentirsi a casa.",t:{
+      es:"¡Lily, una persona súper hospitalaria! En su departamento es como sentirse en casa.",
+      en:"Lily is a super hospitable person! In her apartment it feels like being at home.",
+      pt:"A Lily é uma pessoa super hospitaleira! No apartamento dela é como se sentir em casa."}},
+    {a:"Agus",src:"Instagram",o:"es",t:{
+      es:"Qué placer haber podido hospedarme en tu hogar, que me resultó tan acogedor. Te agradezco infinitamente tu amabilidad y tu atención tan amorosa… ¡Me sentí como en casa!",
+      en:"What a pleasure to have stayed in your home, which I found so welcoming. I thank you endlessly for your kindness and your loving attention… I felt at home!",
+      pt:"Que prazer ter me hospedado na sua casa, que achei tão acolhedora. Agradeço infinitamente a sua gentileza e a sua atenção tão carinhosa… Me senti em casa!"}},
+    {a:"Carlita",src:"Airbnb",nota:"5/5",o:"es",t:{
+      es:"El mejor viaje de mi vida… no solo conocí un paraíso sino que todo se potenció más al haberme hospedado con Lily… fue estar en casa desde el primer día.",
+      en:"The best trip of my life… I not only discovered a paradise, everything was even better for having stayed with Lily… it felt like being at home from the first day.",
+      pt:"A melhor viagem da minha vida… não só conheci um paraíso, como tudo ficou ainda melhor por ter me hospedado com a Lily… foi estar em casa desde o primeiro dia."}},
+    {a:"Flor",src:"Instagram",o:"es",t:{
+      es:"Gracias a vos Lily, por tu hospitalidad y buena compañía. Nos charlamos todo, comí super rico y me sentí como en casa. Gracias también a Chiarita por compartirme su espacio.",
+      en:"Thank you, Lily, for your hospitality and good company. We talked about everything, I ate super well and felt at home. Thanks also to Chiarita for sharing her space with me.",
+      pt:"Obrigada, Lily, pela hospitalidade e boa companhia. Conversamos sobre tudo, comi superbem e me senti em casa. Obrigada também à Chiarita por dividir o espaço dela comigo."}},
+    {a:"Carla",src:"Instagram",o:"es",t:{
+      es:"Hermoso lugar. Confortable y muy cálido. Cerca de todo, súper céntrico. ¡Gracias Lily por estos días tan lindos!",
+      en:"Beautiful place. Comfortable and very warm. Close to everything, super central. Thank you, Lily, for such lovely days!",
+      pt:"Lugar lindo. Confortável e muito caloroso. Perto de tudo, super central. Obrigada, Lily, por estes dias tão lindos!"}},
+    {a:"Vero",src:"Instagram",o:"es",t:{
+      es:"Se siente como estar en casa. Y lo mejor… la dueña. Lily es quien le imprime humanidad al espacio.",
+      en:"It feels like being at home. And the best part… the owner. Lily is the one who brings humanity to the place.",
+      pt:"É como estar em casa. E o melhor… a dona. A Lily é quem dá humanidade ao espaço."}},
+    {a:"Ivanna",src:"Instagram",o:"es",t:{
+      es:"Lindo alojamiento en un hermoso lugar con una anfitriona de lujo. ¡No se lo pierdan!",
+      en:"Lovely accommodation in a beautiful place with a first-class host. Don't miss it!",
+      pt:"Lindo alojamento num lugar lindo, com uma anfitriã de luxo. Não percam!"}},
+    {a:"Cristina",src:"Instagram",o:"es",t:{
+      es:"Muchas gracias Lily por recibirme en tu hogar. Me encantó conocerte y compartir con vos y con las chicas un momento tan lindo.",
+      en:"Thank you so much, Lily, for welcoming me into your home. I loved meeting you and sharing such a lovely moment with you and the girls.",
+      pt:"Muito obrigada, Lily, por me receber na sua casa. Adorei te conhecer e compartilhar com você e com as meninas um momento tão lindo."}},
+    {a:"Dolores",src:"Instagram",o:"es",t:{
+      es:"Estuve a mi aire en tu casa. Gracias por tu disposición y calidez. Y vuelvo en cualquier momento.",
+      en:"I felt completely at ease in your home. Thank you for your willingness to help and your warmth. And I'll come back anytime.",
+      pt:"Me senti totalmente à vontade na sua casa. Obrigada pela sua disposição e pelo seu carinho. E volto a qualquer momento."}},
+    {a:"Leticia",src:"Instagram",o:"es",t:{
+      es:"Sos un amor… gracias por tu atención, tu calidez y por hacer de mi estadía lo mejor.",
+      en:"You're a sweetheart… thank you for your attention, your warmth and for making my stay the best.",
+      pt:"Você é um amor… obrigada pela atenção, pelo carinho e por fazer da minha estadia a melhor."}},
+    {a:"Claudia",src:"Instagram",o:"es",t:{
+      es:"¡Súper recomendable! Estuve aquí y me encantó. ¡Gracias Lily!",
+      en:"Highly recommended! I stayed here and loved it. Thank you, Lily!",
+      pt:"Super recomendável! Fiquei aqui e adorei. Obrigada, Lily!"}},
+    {a:"Ceci",src:"Instagram",o:"es",t:{
+      es:"Siiiii, realmente se siente hogar tu casa, gracias.",
+      en:"Yesss, your house really feels like a home, thank you.",
+      pt:"Siiiim, a sua casa realmente parece um lar, obrigada."}},
+    {a:"Gisela",src:"Booking.com",o:"es",t:{
+      es:"Lo mejor es la ubicación. La anfitriona es super amable.",
+      en:"The best thing is the location. The host is super friendly.",
+      pt:"O melhor é a localização. A anfitriã é super simpática."}},
+    {a:"Isabel",src:"Airbnb",nota:"5/5",o:"es",t:{
+      es:"Excelente!! Muy recomendable.",en:"Excellent!! Highly recommended.",pt:"Excelente!! Muito recomendável."}},
+    {a:"Marichelar",src:"Booking.com",o:"es",t:{
+      es:"Excelente amabilidad de Lily, la anfitriona.",
+      en:"Excellent kindness from Lily, the host.",
+      pt:"Excelente simpatia da Lily, a anfitriã."}}
+  ]
+};
+
+const L={
+es:{
+  htmlLang:"es", locale:"es-AR", cur:"$",
+  ui:{hostB:"Soy Lily",hostS:"Tu anfitriona en San Martín de los Andes",swipe:"Deslizá para ver más →",eyInc:"Qué incluye",h2Inc:"Todo lo que necesitás",ctaWA:"Consultar por WhatsApp",ctaWA2:"Escribime por WhatsApp",eyPropuesta:"Mi propuesta",voiceB:"Escuchá mi voz",formT:"Planificá tu estadía",lblIn:"Ingreso",lblOut:"Egreso",lblPax:"Personas",p1:"1 persona",p2:"2 personas",p3:"3 personas",send:"Consultar disponibilidad",eyUbic:"La ubicación",eyLugar:"El lugar",h2Lugar:"Mirá cómo se vive",eyTar:"Tarifas",h2Tar:"Precios por noche",eyPal:"En sus palabras",h2Pal:"Lo que cuentan quienes se hospedaron",eyAlr:"Alrededores",h2Alr:"Un paseo a pasos de casa",eyMap:"Ubicación",h2Map:"En pleno centro",pinT:"Mi hogar",pinS:"San Martín de los Andes · a tres calles del lago",maplink:"Ver mi hogar en Google Maps →",eyFaq:"Preguntas frecuentes",h2Faq:"Antes de reservar",credit:"Creado por",ig:"Instagram @elhogardelily"},
+  voiceT:"Mi propuesta, contada por mí",
+  lang:"Aviso: en la casa se habla solamente español, pero las huéspedes de cualquier país son bienvenidas.",
+  waHint:"",
+  titular:"Un espacio en mi hogar, en el centro de San Martín de los Andes",
+  bajada:"Para mujeres que viajan solas. A tres calles del lago, como en casa.",
+  propTitulo:"Un lugar para sentirte en casa",
+  propuesta:[
+    "Si viajás sola por la Patagonia y buscás un lugar que se sienta como un hogar, este espacio en mi casa es para vos.",
+    "Soy Lily y estoy en pleno centro de San Martín de los Andes, a tres calles del lago, en un lugar seguro, con la comodidad de estar como en casa.",
+    "Hace casi nueve años que recibo mujeres de todo el mundo: Chile, Perú, Francia, Dinamarca, Israel, Italia, Rusia, Lituania, Letonia… más de quince países ya.",
+    "Tenés tu espacio privado para descansar y compartís conmigo las áreas comunes (cocina, comedor y baño), en un ambiente tranquilo, junto a mi gatita Chiara.",
+    "Consultame fechas por mensaje directo y te cuento todo. Te espero."],
+  introTitulo:"Todo a mano, y en calma",
+  intro:["Estás en pleno centro: comercios, agencias de turismo y todas las comodidades a pasos de la puerta, con solo salir a la calle.","Y cuando volvés, te espera la tranquilidad de un hogar, a tres calles del lago."],
+  viaje:["Armemos tu viaje","Si querés ir programando tu viaje con anticipación, qué lugares recorrer y qué lugares visitar, escribime sin dudar. Lo vamos armando juntas."],
+  stats:[["9,9","en Booking"],["5/5","en Airbnb"],["Casi 9","años recibiendo viajeras"]],
+  paises:"Viajeras de Chile, Perú, Francia, Dinamarca, Israel, Italia y más de quince países.",
+  galeria:["Tu espacio de descanso: sillón cama preparado","","Tu espacio, con ventana y calefacción","","Chiara, mi gatita","Comedor (área común)","Baño compartido","Cocina compartida"],
+  notaGaleria:"Tu espacio es privado. Las áreas comunes (cocina, comedor y baño) las compartís solo conmigo y con Chiara, mi gatita.",
+  tarifas:[["Diciembre","por noche"],["Enero y febrero","por noche"]],
+  promoEtiqueta:"Promo reservando antes del 27/12",
+  promoNota:"Este precio promo es exclusivo de esta página: no lo vas a encontrar en Booking, Airbnb ni en ninguna otra plataforma.",
+  reglas:["Mínimo 3 noches","Check-in de 15 a 20 hs","Check-out hasta las 10 hs"],
+  notaTarifas:"Valores de referencia en pesos argentinos, por noche. Para otras fechas, consultame y te respondo enseguida.",
+  puntajes:[["9,9/10","Booking · 8 comentarios"],["5/5","Airbnb"]],
+  alrededores:["La playa del lago en verano","Una cerveza con vista al lago","Miradores sobre el lago","El puerto al anochecer","El centro de noche","La costanera del lago"],
+  mapa:"Tocá el botón para ver en Google Maps dónde queda mi hogar, a tres calles del lago.",
+  faq:[
+    ["¿Cuáles son los horarios de ingreso y egreso?","El check-in es de 15 a 20 hs y el check-out hasta las 10 hs."],
+    ["¿Cuántas noches como mínimo?","El mínimo es de 3 noches."],
+    ["¿Cómo reservo?","Elegí las fechas y tocá “Consultar disponibilidad”: se abre WhatsApp con tu consulta. También podés escribirme por mensaje directo a @elhogardelily en Instagram. Te respondo con la disponibilidad y los pasos para confirmar."],
+    ["¿Qué espacios son privados y cuáles se comparten?","Tu espacio con sillón cama es privado. Las áreas comunes (cocina, comedor y baño) se comparten solo conmigo y con mi gatita Chiara, porque estás dentro de mi hogar."],
+    ["¿Hay mascotas en la casa?","Sí, vive conmigo Chiara, mi gatita, que comparte las áreas comunes de la casa."],
+    ["¿Qué incluye la estadía?","Calefacción, ventilador para el verano, ropa de cama y toallas (toallas cada 3 o 4 días y sábanas una vez por semana), Wi-Fi y TV para tus aplicaciones. No hay desayuno ni cochera."],
+    ["¿Cómo es la seña?","Para confirmar la reserva se abona una seña equivalente a 1 noche. La seña no es reembolsable."],
+    ["¿Se habla inglés u otro idioma?","En la casa se habla solamente español, pero las huéspedes de cualquier país son bienvenidas."],
+    ["¿Dónde queda?","En pleno centro de San Martín de los Andes, a tres calles del lago, cerca de comercios y agencias. Tocá el botón del mapa para ver el punto exacto."]],
+ incluye:[["📶","Wi-Fi"],["🔥","Calefacción"],["🌀","Ventilador para el verano"],["🛏️","Ropa de cama y toallas"],["📺","TV para tus aplicaciones"],["🍳","Cocina compartida y equipada"],["🚿","Baño compartido"],["🔒","Tu espacio privado"]],
+  noInc:"No hay desayuno ni cochera.",
+  pasosT:"Cómo reservar",
+  pasos:["Elegís tus fechas y me escribís por WhatsApp.","Te confirmo la disponibilidad y el importe.","Reservás con una seña equivalente a 1 noche. La seña no es reembolsable."],
+  pie:"San Martín de los Andes, Neuquén · Patagonia, Argentina",
+  d:{guest:"Huésped",audioErr:"No se pudo reproducir el audio en este navegador.",noche:"noche",noches:"noches",min:"El mínimo es de {n} noches.",pax:"Consultame la tarifa para {p} personas.",aprox:"aproximadamente",promo:" con la promo",ref:"(valor de referencia)",otras:"Para esas fechas consultame la tarifa.",trad:"Traducción del {l}",orig:"Ver original",ver:"Ver traducción",
+    langs:{es:"español",en:"inglés",fr:"francés",it:"italiano",da:"danés",pt:"portugués"}}
+},
+en:{
+  htmlLang:"en", locale:"en-US", cur:"AR$ ",
+  ui:{hostB:"I'm Lily",hostS:"Your host in San Martín de los Andes",swipe:"Swipe for more →",eyInc:"What's included",h2Inc:"Everything you need",ctaWA:"Enquire on WhatsApp",ctaWA2:"Message me on WhatsApp",eyPropuesta:"My invitation",voiceB:"Listen to my voice",formT:"Plan your stay",lblIn:"Check-in",lblOut:"Check-out",lblPax:"Guests",p1:"1 guest",p2:"2 guests",p3:"3 guests",send:"Check availability",eyUbic:"The location",eyLugar:"The place",h2Lugar:"See how it feels to stay here",eyTar:"Rates",h2Tar:"Prices per night",eyPal:"In their words",h2Pal:"What past guests say",eyAlr:"Around the house",h2Alr:"A walk steps from home",eyMap:"Location",h2Map:"Right in the centre",pinT:"My home",pinS:"San Martín de los Andes · three blocks from the lake",maplink:"See my home on Google Maps →",eyFaq:"Frequently asked questions",h2Faq:"Before you book",credit:"Created by",ig:"Instagram @elhogardelily"},
+  voiceT:"My invitation, in my own voice (Spanish)",
+  lang:"Please note: only Spanish is spoken in the house, but travellers from any country are welcome.",
+  waHint:"The message opens in Spanish, the language of the house.",
+  titular:"A space in my home, in the heart of San Martín de los Andes",
+  bajada:"For women travelling alone. Three blocks from the lake, just like home.",
+  propTitulo:"A place to feel at home",
+  propuesta:[
+    "If you are travelling alone through Patagonia and looking for a place that feels like a home, this space in my house is for you.",
+    "I'm Lily, and I'm right in the centre of San Martín de los Andes, three blocks from the lake, in a safe place, with the comfort of being at home.",
+    "For almost nine years I've been welcoming women from all over the world: Chile, Peru, France, Denmark, Israel, Italy, Russia, Lithuania, Latvia… more than fifteen countries so far.",
+    "You have your own private space to rest, and you share the common areas (kitchen, dining room and bathroom) with me, in a quiet atmosphere, along with my cat Chiara.",
+    "Message me your dates and I'll tell you everything. I'm waiting for you."],
+  introTitulo:"Everything close by, and calm",
+  intro:["You're right in the centre: shops, travel agencies and every comfort steps from the door, just by walking out into the street.","And when you come back, the quiet of a home awaits you, three blocks from the lake."],
+  viaje:["Let's plan your trip","If you'd like to plan your trip in advance — which places to explore and visit — write to me anytime. We'll put it together side by side."],
+  stats:[["9.9","on Booking"],["5/5","on Airbnb"],["Almost 9","years welcoming travellers"]],
+  paises:"Travellers from Chile, Peru, France, Denmark, Israel, Italy and more than fifteen countries.",
+  galeria:["Your resting space: sofa bed made up","","Your space, with a window and heating","","Chiara, my cat","Dining room (shared area)","Shared bathroom","Shared kitchen"],
+  notaGaleria:"Your space is private. You share the common areas (kitchen, dining room and bathroom) only with me and with Chiara, my cat.",
+  tarifas:[["December","per night"],["January and February","per night"]],
+  promoEtiqueta:"Promo for bookings before 27 December",
+  promoNota:"This promo price is exclusive to this page: you will not find it on Booking, Airbnb or any other platform.",
+  reglas:["Minimum 3 nights","Check-in from 3 to 8 pm","Check-out by 10 am"],
+  notaTarifas:"Reference prices in Argentine pesos (AR$), per night. For other dates, message me and I'll reply right away.",
+  puntajes:[["9.9/10","Booking · 8 reviews"],["5/5","Airbnb"]],
+  alrededores:["The lake beach in summer","A beer with a lake view","Lookouts over the lake","The harbour at dusk","Downtown at night","The lakeside promenade"],
+  mapa:"Tap the button to see on Google Maps where my home is, three blocks from the lake.",
+  faq:[
+    ["What are the check-in and check-out times?","Check-in is from 3 to 8 pm and check-out is by 10 am."],
+    ["What is the minimum stay?","The minimum is 3 nights."],
+    ["How do I book?","Pick your dates and tap “Check availability”: WhatsApp opens with your enquiry. You can also send me a direct message at @elhogardelily on Instagram. I'll reply with availability and the steps to confirm."],
+    ["Which spaces are private and which are shared?","Your space with the sofa bed is private. The common areas (kitchen, dining room and bathroom) are shared only with me and my cat Chiara, because you're staying inside my home."],
+    ["Are there pets in the house?","Yes, I live with Chiara, my cat, who shares the common areas of the house."],
+    ["What is included?","Heating, a fan for the summer, bed linens and towels (towels changed every 3 or 4 days, sheets once a week), Wi-Fi and a TV for your own apps. Breakfast and parking are not included."],
+    ["How does the deposit work?","To confirm your booking you pay a deposit equal to 1 night. The deposit is non-refundable."],
+    ["Do you speak English or other languages?","Only Spanish is spoken in the house, but travellers from any country are welcome."],
+    ["Where is it?","Right in the centre of San Martín de los Andes, three blocks from the lake, close to shops and agencies. Tap the map button to see the exact spot."]],
+ incluye:[["📶","Wi-Fi"],["🔥","Heating"],["🌀","Fan for the summer"],["🛏️","Bed linens and towels"],["📺","TV for your own apps"],["🍳","Shared, fully equipped kitchen"],["🚿","Shared bathroom"],["🔒","Your private space"]],
+  noInc:"Breakfast and parking are not included.",
+  pasosT:"How to book",
+  pasos:["Choose your dates and message me on WhatsApp.","I confirm availability and the total.","You book with a deposit equal to 1 night. The deposit is non-refundable."],
+  pie:"San Martín de los Andes, Neuquén · Patagonia, Argentina",
+  d:{guest:"Guest",audioErr:"The audio could not be played in this browser.",noche:"night",noches:"nights",min:"The minimum stay is {n} nights.",pax:"Message me for the rate for {p} guests.",aprox:"approximately",promo:" with the promo",ref:"(reference price)",otras:"For those dates, message me for the rate.",trad:"Translated from {l}",orig:"Show original",ver:"Show translation",
+    langs:{es:"Spanish",en:"English",fr:"French",it:"Italian",da:"Danish",pt:"Portuguese"}}
+},
+pt:{
+  htmlLang:"pt", locale:"pt-BR", cur:"AR$ ",
+  ui:{hostB:"Eu sou a Lily",hostS:"Sua anfitriã em San Martín de los Andes",swipe:"Deslize para ver mais →",eyInc:"O que está incluído",h2Inc:"Tudo o que você precisa",ctaWA:"Consultar pelo WhatsApp",ctaWA2:"Me escreva no WhatsApp",eyPropuesta:"Meu convite",voiceB:"Ouça a minha voz",formT:"Planeje sua estadia",lblIn:"Entrada",lblOut:"Saída",lblPax:"Pessoas",p1:"1 pessoa",p2:"2 pessoas",p3:"3 pessoas",send:"Consultar disponibilidade",eyUbic:"A localização",eyLugar:"O lugar",h2Lugar:"Veja como é ficar aqui",eyTar:"Tarifas",h2Tar:"Preços por noite",eyPal:"Em suas palavras",h2Pal:"O que contam as hóspedes",eyAlr:"Arredores",h2Alr:"Um passeio a poucos passos de casa",eyMap:"Localização",h2Map:"Bem no centro",pinT:"Minha casa",pinS:"San Martín de los Andes · a três quadras do lago",maplink:"Ver minha casa no Google Maps →",eyFaq:"Perguntas frequentes",h2Faq:"Antes de reservar",credit:"Criado por",ig:"Instagram @elhogardelily"},
+  voiceT:"Meu convite, na minha voz (em espanhol)",
+  lang:"Aviso: na casa só se fala espanhol, mas viajantes de qualquer país são bem-vindas.",
+  waHint:"A mensagem abre em espanhol, o idioma da casa.",
+  titular:"Um espaço na minha casa, no centro de San Martín de los Andes",
+  bajada:"Para mulheres que viajam sozinhas. A três quadras do lago, como em casa.",
+  propTitulo:"Um lugar para se sentir em casa",
+  propuesta:[
+    "Se você viaja sozinha pela Patagônia e procura um lugar que pareça um lar, este espaço na minha casa é para você.",
+    "Sou a Lily e estou bem no centro de San Martín de los Andes, a três quadras do lago, num lugar seguro, com o conforto de estar em casa.",
+    "Há quase nove anos recebo mulheres do mundo todo: Chile, Peru, França, Dinamarca, Israel, Itália, Rússia, Lituânia, Letônia… já são mais de quinze países.",
+    "Você tem o seu espaço privado para descansar e divide comigo as áreas comuns (cozinha, sala de jantar e banheiro), num ambiente tranquilo, junto com a minha gatinha Chiara.",
+    "Me escreva com as datas e eu conto tudo. Te espero."],
+  introTitulo:"Tudo por perto, e em calma",
+  intro:["Você está bem no centro: comércios, agências de turismo e todas as comodidades a poucos passos da porta, bastando sair à rua.","E quando você volta, a tranquilidade de um lar te espera, a três quadras do lago."],
+  viaje:["Vamos planejar a sua viagem","Se quiser ir planejando a sua viagem com antecedência, quais lugares percorrer e quais visitar, me escreva sem hesitar. Vamos montando juntas."],
+  stats:[["9,9","no Booking"],["5/5","no Airbnb"],["Quase 9","anos recebendo viajantes"]],
+  paises:"Viajantes do Chile, Peru, França, Dinamarca, Israel, Itália e de mais de quinze países.",
+  galeria:["Seu espaço de descanso: sofá-cama arrumado","","Seu espaço, com janela e aquecimento","","Chiara, minha gatinha","Sala de jantar (área comum)","Banheiro compartilhado","Cozinha compartilhada"],
+  notaGaleria:"Seu espaço é privado. As áreas comuns (cozinha, sala de jantar e banheiro) você divide só comigo e com a Chiara, minha gatinha.",
+  tarifas:[["Dezembro","por noite"],["Janeiro e fevereiro","por noite"]],
+  promoEtiqueta:"Promoção para reservas antes de 27/12",
+  promoNota:"Este preço promocional é exclusivo desta página: você não o encontra no Booking, no Airbnb nem em nenhuma outra plataforma.",
+  reglas:["Mínimo de 3 noites","Check-in das 15h às 20h","Check-out até as 10h"],
+  notaTarifas:"Valores de referência em pesos argentinos (AR$), por noite. Para outras datas, me escreva e respondo logo.",
+  puntajes:[["9,9/10","Booking · 8 comentários"],["5/5","Airbnb"]],
+  alrededores:["A praia do lago no verão","Uma cerveja com vista para o lago","Mirantes sobre o lago","O porto ao entardecer","O centro à noite","A orla do lago"],
+  mapa:"Toque no botão para ver no Google Maps onde fica a minha casa, a três quadras do lago.",
+  faq:[
+    ["Quais são os horários de entrada e saída?","O check-in é das 15h às 20h e o check-out até as 10h."],
+    ["Qual é o mínimo de noites?","O mínimo é de 3 noites."],
+    ["Como reservo?","Escolha as datas e toque em “Consultar disponibilidade”: o WhatsApp abre com a sua consulta. Você também pode me escrever por mensagem direta para @elhogardelily no Instagram. Respondo com a disponibilidade e os passos para confirmar."],
+    ["Quais espaços são privados e quais são compartilhados?","O seu espaço com sofá-cama é privado. As áreas comuns (cozinha, sala de jantar e banheiro) são divididas só comigo e com a minha gatinha Chiara, porque você fica dentro da minha casa."],
+    ["Há animais de estimação na casa?","Sim, mora comigo a Chiara, minha gatinha, que divide as áreas comuns da casa."],
+    ["O que está incluído?","Aquecimento, ventilador para o verão, roupa de cama e toalhas (toalhas trocadas a cada 3 ou 4 dias e lençóis uma vez por semana), Wi-Fi e TV para os seus aplicativos. Não há café da manhã nem garagem."],
+    ["Como funciona o sinal?","Para confirmar a reserva, paga-se um sinal equivalente a 1 diária. O sinal não é reembolsável."],
+    ["Vocês falam inglês ou outros idiomas?","Na casa só se fala espanhol, mas viajantes de qualquer país são bem-vindas."],
+    ["Onde fica?","Bem no centro de San Martín de los Andes, a três quadras do lago, perto de comércios e agências. Toque no botão do mapa para ver o ponto exato."]],
+ incluye:[["📶","Wi-Fi"],["🔥","Aquecimento"],["🌀","Ventilador para o verão"],["🛏️","Roupa de cama e toalhas"],["📺","TV para os seus aplicativos"],["🍳","Cozinha compartilhada e equipada"],["🚿","Banheiro compartilhado"],["🔒","O seu espaço privado"]],
+  noInc:"Não há café da manhã nem garagem.",
+  pasosT:"Como reservar",
+  pasos:["Escolha as datas e me escreva pelo WhatsApp.","Eu confirmo a disponibilidade e o valor.","Você reserva com um sinal equivalente a 1 diária. O sinal não é reembolsável."],
+  pie:"San Martín de los Andes, Neuquén · Patagônia, Argentina",
+  d:{guest:"Hóspede",audioErr:"Não foi possível reproduzir o áudio neste navegador.",noche:"noite",noches:"noites",min:"O mínimo é de {n} noites.",pax:"Me escreva para saber a tarifa para {p} pessoas.",aprox:"aproximadamente",promo:" com a promoção",ref:"(valor de referência)",otras:"Para essas datas, me escreva para saber a tarifa.",trad:"Tradução do {l}",orig:"Ver original",ver:"Ver tradução",
+    langs:{es:"espanhol",en:"inglês",fr:"francês",it:"italiano",da:"dinamarquês",pt:"português"}}
+}};
+/* ===================== FIN DE LOS DATOS ===================== */
+
+const IMG={
+ "hero": "hero.webp",
+ "puerto": "puerto.webp",
+ "comedor": "comedor.webp",
+ "bano": "bano.webp",
+ "cocina": "cocina.webp",
+ "playa": "playa.webp",
+ "cerveza": "cerveza.webp",
+ "mirador": "mirador.webp",
+ "plaza": "plaza.webp",
+ "costanera": "costanera.webp",
+ "logo": "logo.webp",
+ "vexxa": "vexxa.webp",
+ "cama1": "cama1.webp",
+ "cama2": "cama2.webp",
+ "cama3": "cama3.webp",
+ "cama4": "cama4.webp",
+ "cama5": "cama5.webp",
+ "lily": "lily.webp"
+};
+const AUDIO="propuesta.mp3";
+const VIDEO="logo.mp4";
+
+const $=id=>document.getElementById(id);
+const wa=(txt)=>"https://wa.me/"+SITE.whatsapp+"?text="+encodeURIComponent(txt||SITE.saludoWA);
+function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!==undefined)e.innerHTML=html;return e}
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const clear=id=>{$(id).innerHTML=""};
+
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const parse=s=>{const p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2])};
+const fmt=d=>String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+d.getFullYear();
+const today=new Date();today.setHours(0,0,0,0);
+const promoOn=today<parse(SITE.promoAntes);
+const unit=t=>promoOn?t.promo:t.real;
+
+let lang="es",T=L.es;
+const money=n=>T.cur+Math.round(n).toLocaleString(T.locale);
+
+const d1=$("d1"),d2=$("d2"),est=$("est");
+d1.min=iso(today);
+let voiceDur=0;
+const mm=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+function voiceLabel(){$("voiceTime").textContent=T.voiceT+(voiceDur?" · "+mm(voiceDur):"")}
+
+function render(l){
+  lang=l;T=L[l];
+  document.documentElement.lang=T.htmlLang;
+  document.title="El Hogar de Lily · San Martín de los Andes";
+  document.querySelectorAll("[data-t]").forEach(n=>{n.textContent=T.ui[n.dataset.t]});
+  document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+  ["ctaTop","ctaRates","ctaFoot","fab","ctaTrip"].forEach(i=>$(i).href=wa());
+  $("ctaIg").href="https://www.instagram.com/"+SITE.instagram+"/";
+  $("h1").textContent=T.titular;$("sub").textContent=T.bajada;
+  $("propTitle").textContent=T.propTitulo;
+  clear("propText");T.propuesta.forEach(p=>$("propText").appendChild(el("p","",p)));
+  $("langNote").textContent=T.lang;
+  voiceLabel();
+  $("tripT").textContent=T.viaje[0];$("tripP").textContent=T.viaje[1];
+  $("introTitle").textContent=T.introTitulo;
+  clear("introText");T.intro.forEach(p=>$("introText").appendChild(el("p","",p)));
+  clear("stats");T.stats.forEach(s=>$("stats").appendChild(el("div","stat","<b>"+s[0]+"</b><span>"+s[1]+"</span>")));
+  $("countries").textContent=T.paises;
+  clear("gal");
+  SITE.galeria.forEach((g,i)=>{
+    const cap=T.galeria[i]||"";const alt=cap||T.galeria[0];
+    const f=el("figure",g.wide?"wide":"");
+    const im=new Image();im.src=IMG[g.k];im.alt=alt;im.loading="lazy";if(g.pos)im.style.objectPosition=g.pos;
+    f.appendChild(im);if(cap)f.appendChild(el("figcaption","",cap));
+    f.onclick=()=>{$("lbi").src=IMG[g.k];$("lbi").alt=alt;$("lb").classList.add("on")};
+    $("gal").appendChild(f);
+  });
+  $("shareNote").textContent=T.notaGaleria;
+  clear("rules");T.reglas.forEach(r=>$("rules").appendChild(el("li","",r)));
+  $("fine").textContent=T.notaTarifas;
+  clear("amen");T.incluye.forEach(a=>$("amen").appendChild(el("div","","<i>"+a[0]+"</i><span>"+a[1]+"</span>")));
+  $("amenNo").textContent=T.noInc;
+  $("stepsT").textContent=T.pasosT;clear("steps");T.pasos.forEach(x=>$("steps").appendChild(el("li","",x)));
+  if(promoOn){$("promoBox").innerHTML="<span class='promo'>"+T.promoEtiqueta+"</span>";$("promoNote").textContent=T.promoNota}
+  clear("rates");
+  SITE.tarifas.forEach((t,i)=>{
+    const pr=promoOn?"<span class='old'>"+money(t.real)+"</span>":"";
+    $("rates").appendChild(el("div","rate","<div>"+T.tarifas[i][0]+"<small>"+T.tarifas[i][1]+"</small></div><div class='pp'>"+pr+"<span class='p'>"+money(unit(t))+"</span></div>"));
+  });
+  clear("badges");T.puntajes.forEach(p=>$("badges").appendChild(el("div","badge","<b>"+p[0]+"</b><span>"+p[1]+"</span>")));
+  clear("revs");
+  SITE.resenas.forEach(r=>{
+    const foreign=r.o!==l;
+    const q=el("q","",esc(r.t[l]));
+    const c=el("div","rcard");c.appendChild(q);
+    if(foreign){
+      const b=el("button","tr",T.d.trad.replace("{l}",T.d.langs[r.o])+" · "+T.d.orig);b.type="button";
+      let showOrig=false;
+      b.onclick=()=>{showOrig=!showOrig;
+        q.innerHTML=esc(showOrig?(r.orig||r.t[r.o]||r.t.en):r.t[l]);
+        b.textContent=showOrig?T.d.ver:T.d.trad.replace("{l}",T.d.langs[r.o])+" · "+T.d.orig};
+      c.appendChild(b);
+    }
+    c.appendChild(el("div","who","<b>"+esc(r.a||T.d.guest)+"</b> · "+r.src+(r.nota?"<span class='score'>"+r.nota+"</span>":"")));
+    $("revs").appendChild(c);
+  });
+  clear("near");
+  SITE.alrededores.forEach((k,i)=>{
+    const c=el("div","card");const im=new Image();im.src=IMG[k];im.alt=T.alrededores[i];im.loading="lazy";
+    c.appendChild(im);c.appendChild(el("p","",T.alrededores[i]));$("near").appendChild(c);
+  });
+  $("mapcap").textContent=T.mapa;$("maplink").href=SITE.mapaEnlace;
+  clear("faq");T.faq.forEach(q=>$("faq").appendChild(el("details","","<summary>"+q[0]+"</summary><p>"+q[1]+"</p>")));
+  $("footTxt").textContent=T.pie;
+  $("waHint").textContent=T.waHint;$("waHint").style.display=T.waHint?"block":"none";
+  update();
+}
+
+/* ---- Audio ---- */
+(function(){
+  const au=$("voice"),btn=$("voiceBtn"),ic=$("voiceIcon"),bar=$("voiceBar");
+  au.src=AUDIO;
+  au.addEventListener("loadedmetadata",()=>{voiceDur=au.duration;voiceLabel()});
+  au.addEventListener("timeupdate",()=>{if(au.duration)bar.style.width=(100*au.currentTime/au.duration)+"%"});
+  au.addEventListener("error",()=>{ic.textContent="▶";$("voiceTime").textContent=T.d.audioErr});
+  au.addEventListener("ended",()=>{ic.textContent="▶";bar.style.width="0"});
+  btn.onclick=()=>{
+    try{
+      if(au.paused){const pr=au.play();if(pr&&pr.catch)pr.catch(()=>{ic.textContent="▶";$("voiceTime").textContent=T.d.audioErr});ic.textContent="❚❚"}
+      else{au.pause();ic.textContent="▶"}
+    }catch(e){}
+  };
+})();
+
+$("heroPhoto").src=IMG.hero;$("bgBlur").style.backgroundImage="url("+IMG.hero+")";
+$("logoTop").src=IMG.logo;$("hostImg").src=IMG.lily;$("pinImg").src=IMG.logo;$("vexxaImg").src=IMG.vexxa;
+{const v=$("logoVid");v.muted=true;v.src=VIDEO;try{const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{})}catch(e){}}
+$("lb").onclick=()=>$("lb").classList.remove("on");
+(function(){const f=$("fab");const chk=()=>f.classList.toggle("on",window.scrollY>520);window.addEventListener("scroll",chk,{passive:true});chk()})();
+
+/* ---- Formulario de fechas ---- */
+function update(){
+  est.style.display="none";est.className="est";
+  if(d1.value){const n=parse(d1.value);n.setDate(n.getDate()+1);d2.min=iso(n);if(d2.value&&parse(d2.value)<=parse(d1.value))d2.value=""}
+  if(!d1.value||!d2.value)return;
+  const a=parse(d1.value),z=parse(d2.value);
+  const noches=Math.round((z-a)/86400000);
+  let msg="<b>"+noches+" "+(noches===1?T.d.noche:T.d.noches)+"</b>";
+  if(noches<SITE.minNoches){est.className="est warn";est.innerHTML=msg+" · "+T.d.min.replace("{n}",SITE.minNoches);est.style.display="block";return}
+  let total=0,ok=true;
+  for(let i=0;i<noches;i++){
+    const d=new Date(a);d.setDate(d.getDate()+i);
+    const t=SITE.tarifas.find(x=>x.meses.includes(d.getMonth()));
+    if(!t){ok=false;break}total+=unit(t);
+  }
+  est.innerHTML=ok?msg+" · "+T.d.aprox+" <b>"+money(total)+"</b>"+(promoOn?T.d.promo:"")+" "+T.d.ref:msg+" · "+T.d.otras;
+  est.style.display="block";
+}
+[d1,d2].forEach(x=>x.addEventListener("change",update));
+$("send").onclick=()=>{
+  let t=SITE.saludoWA+(promoOn?' Me interesa la promo.':'');
+  if(d1.value&&d2.value){
+    const a=parse(d1.value),z=parse(d2.value);
+    t+=" Ingreso: "+fmt(a)+". Egreso: "+fmt(z)+".";
+  }else{t+=" ¿Me contás qué fechas tenés disponibles?"}
+  window.open(wa(t),"_blank");
+};
+document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>render(b.dataset.l));
+(function(){
+  let l="es";
+  try{const n=(navigator.language||"es").slice(0,2).toLowerCase();l=n==="pt"?"pt":(n==="es"?"es":"en")}catch(e){}
+  render(l);
+})();
+</script>
+</body>
+</html>
